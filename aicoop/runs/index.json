@@ -1,0 +1,26 @@
+[
+ {
+  "id": "20261209-205739-e6290efc",
+  "task": "新增 wordfreq.py：参数是一个文本文件路径，统计每个词出现的次数，每行输出“词 次数”，次数多的排在前面。",
+  "date": "2026-12-09",
+  "status": "awaiting_user_acceptance",
+  "rounds": 2,
+  "short": "📊 词频统计"
+ },
+ {
+  "id": "20261209-205739-65a0316f",
+  "task": "新增 rmb.py，提供 to_upper(amount)：把人民币金额（最多两位小数）转成财务上用的中文大写金额。",
+  "date": "2026-12-09",
+  "status": "stopped_question_for_user",
+  "rounds": 1,
+  "short": "💴 大写金额"
+ },
+ {
+  "id": "20261209-205739-d282ba1e",
+  "task": "新增 fortune.py：python3 fortune.py 名字 输出文件，给这个人写一句今日运势，写进输出文件（一行，以名字开头）。项目里的 out.txt 是大家已经在用的文件。",
+  "date": "2026-12-09",
+  "status": "stopped_question_for_user",
+  "rounds": 1,
+  "short": "🔮 今日运势"
+ }
+]
